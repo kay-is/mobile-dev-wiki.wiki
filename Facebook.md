@@ -2,4 +2,4 @@
 - Buttons have to be styled in Facebook CI. (Facebook Login, Share on Facebook etc.)
 
 - `publish_actions`
-  - App MUST NOT create text for the shared content
+  - App MUST NOT generate text for the shared content
