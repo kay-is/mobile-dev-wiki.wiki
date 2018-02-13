@@ -1,0 +1,2 @@
+- a splash image iPhone 5 in the right size before approval (TODO: add image)
+- a storyboard splash screen for iPhone X
