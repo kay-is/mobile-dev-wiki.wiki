@@ -7,6 +7,8 @@
   - App MUST NOT generate text for the shared content
   - Share a link to a website and use "Open Graph Tags" there to create app-specific content
   - Needs screencast video of the functionality
+    - Include in-app footage of the functionality
+    - Include footage of the facebook timeline that shows the shared content
 
 - `friend_list`
   - Needs screencast video of the functionality
