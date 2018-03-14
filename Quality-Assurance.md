@@ -1,0 +1,5 @@
+- Use [Sentry](http://sentry.io) to monitor errors
+  - Don't catch errors too early in the dev process or they won't show up in Sentry, only on the users devices.
+- Use screen recordings for bug reports when available
+- Handle networking errors
+  - There should be three state for network requests, loading, success and error.
