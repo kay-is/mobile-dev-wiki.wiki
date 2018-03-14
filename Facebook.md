@@ -10,5 +10,10 @@
     - Include in-app footage of the functionality
     - Include footage of the facebook timeline that shows the shared content
 
-- `friend_list`
-  - Needs screencast video of the functionality
+- Friends
+  - For tagging in posts the `taggable_friends` permission is needed
+    - The Taggable Friends API needs to be aprroved by Facebook
+    - Needs screencast video of the functionality
+
+- SDK/API Errors
+  - Often using the OpenGraph API via a http request delivers better error messages than using the SDK functions.
