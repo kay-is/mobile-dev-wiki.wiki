@@ -1,5 +1,8 @@
 - a splash image iPhone 5 in the right size before approval (TODO: add image)
-- a storyboard splash screen for iPhone X
+
+- Remove black bars on iPhone X with a _storyboard_ splash screen (the default React-Native one)
+
+- Prevent iPad installations with _HealthKit_ capabilities (via Xcode), they don't have to be used in the app.
 
 - In-App Purchases
   - Sandbox
