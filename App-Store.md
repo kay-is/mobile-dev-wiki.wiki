@@ -11,3 +11,5 @@
       4. Login new created sandbox user
       5. Make purchase (won't work every time)
       6. Next test: goto _a._
+
+- When one version was approved you can't upload another build for it, you need to change the version string.
