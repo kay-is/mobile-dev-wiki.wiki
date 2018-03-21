@@ -1,6 +1,8 @@
 - a 512x512 - 1024x1024 app icon, it needs to have transparent background.
 - Buttons MUST be styled in Facebook CI. (Facebook Login, Share on Facebook etc.)
 - Needs simulator build to review iOS apps that aren't already in the App-Store
+- The Advertisment ID has to be added to the Facebook App inside _Facebook for Developers_ 
+  - Settings -> Advanced -> Authorized Advertisment IDs
 
 - `publish_actions`
   - App MUST NOT post without a users consent
