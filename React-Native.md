@@ -1,1 +1,1 @@
-# React-Native
+* React-Native update is best done via `yarn upgrade`. Often errors after such an update go away if Yarn warnings are fixed and the newest version of libraries are installed. (white screen -> probably `glamorous-native` etc.)
