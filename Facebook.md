@@ -16,6 +16,7 @@
   - For tagging in posts the `taggable_friends` permission is needed
     - The Taggable Friends API needs to be aprroved by Facebook
     - Needs screencast video of the functionality
+    - Only friends that also have the app installed and allow tagging are listed
 
 - SDK/API Errors
-  - Often using the OpenGraph API via a http request delivers better error messages than using the SDK functions.
+  - Using the OpenGraph API via a http request can deliver better error messages than using the SDK functions.
