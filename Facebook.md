@@ -1,3 +1,4 @@
+- The FBSDK tries to use the FB app on Android (if it's installed) to login, this needs "release key hashes" of the app to be added to the developer.facebook.com page. The FB app shows the missing hash when called from our app, so we can type it into the FB page.
 - a 512x512 - 1024x1024 app icon, it needs to have transparent background.
 - Facebook login buttons MUST be styled in Facebook CI. (Facebook Login, Share on Facebook etc.)
 - Needs simulator build to review iOS apps that aren't already in the App-Store
