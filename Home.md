@@ -9,3 +9,4 @@
 
 * [App-Store](./App-Store)
   * Things that need to be considered for getting an app into the App-Store.
+  * [Testing in-App purchases/subscriptions](./In-App-Purchases)
